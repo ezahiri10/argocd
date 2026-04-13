@@ -1,0 +1,12 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: test-project
+  namespace: argocd
+spec:
+  description: Test ArgoCD project
+  sourceRepos:
+    - 'https://github.com/ezahiri10/argocd'
+  destinations:
+    - namespace: default
+      server: https://kubernetes.default.svc
